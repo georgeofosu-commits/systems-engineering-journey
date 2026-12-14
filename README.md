@@ -29,7 +29,7 @@ I am expanding my technical expertise into systems engineering through structure
 
 | Module | Status |
 |---|---|
-| IT Fundamentals | In Progress |
+| Build a Data Center | In Progress |
 | Networking | Not Started |
 | Virtualization | Not Started |
 | Windows Server | Not Started |
