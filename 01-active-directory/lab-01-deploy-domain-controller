@@ -1,0 +1,15 @@
+lab-01-deploy-domain-controller/
+├── README.md
+├── architecture/
+│   └── network-diagram.png
+├── screenshots/
+│   ├── 01-server-installation.png
+│   ├── 02-static-ip-configuration.png
+│   ├── 03-add-ad-ds-role.png
+│   └── 04-domain-verification.png
+├── scripts/
+│   └── install-adds.ps1
+├── configuration/
+│   └── server-configuration.md
+├── troubleshooting.md
+└── validation-results.md
